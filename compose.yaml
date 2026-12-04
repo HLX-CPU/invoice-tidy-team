@@ -1,0 +1,12 @@
+services:
+  invoicetidy:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18765:18765"
+    volumes:
+      - ./data:/app/data
+      - ./归档:/app/归档
+    environment:
+      HOST: 0.0.0.0
+      PORT: 18765

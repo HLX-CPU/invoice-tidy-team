@@ -1,0 +1,11 @@
+# 运行数据：原件、账本、日志、口令，绝不入库
+data/
+归档/
+*.zip
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pip-cache/
